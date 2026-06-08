@@ -4,14 +4,15 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": ["backup", "mongodb", "postgresql", "backblaze", "cron"],
+  "author": "Chirag Bagde",
   "license": "ISC",
-  "description": "",
+  "description": "Automated MongoDB and PostgreSQL backup tool with Backblaze B2 cloud storage",
   "dependencies": {
-    "b2": "^0.1.11",
+    "axios": "^1.7.9",
     "backblaze-b2": "^1.7.0",
     "dotenv": "^16.5.0",
     "form-data": "^4.0.2",
