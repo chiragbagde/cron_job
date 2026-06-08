@@ -13,12 +13,8 @@
   "description": "Automated MongoDB and PostgreSQL backup tool with Backblaze B2 cloud storage",
   "dependencies": {
     "axios": "^1.7.9",
-    "backblaze-b2": "^1.7.0",
     "dotenv": "^16.5.0",
-    "form-data": "^4.0.2",
-    "mime": "^4.0.7",
     "mongodb": "^6.15.0",
-    "node-cron": "^3.0.3",
-    "node-fetch": "^3.3.2"
+    "node-cron": "^3.0.3"
   }
 }

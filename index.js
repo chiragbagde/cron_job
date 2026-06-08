@@ -15,7 +15,7 @@ const NEON_TARGET = process.env.DEST_NEON_URI;
     await dumpDbtoCloud(DB_NAME, OUTPUT_DIR);
 
     console.log("⏰ Starting PostgreSQL backup task");
-    backupPostgres(NEON_SOURCE, NEON_TARGET);
+    await backupPostgres(NEON_SOURCE, NEON_TARGET);
 
     console.log("✅ Migration, upload, and backup completed successfully.");
   } catch (error) {
