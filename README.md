@@ -17,6 +17,11 @@ npm install
 npm start
 ```
 
+**Run modes**
+
+- **Once (default):** with `CRON_SCHEDULE` unset, `npm start` runs a single backup and exits (non-zero exit code on failure). Force this any time with `node index.js --once`.
+- **Scheduled:** set `CRON_SCHEDULE` to a cron expression (e.g. `0 3 * * *` for daily at 03:00) and the process stays alive, running the backup on that schedule. Set `RUN_ON_START=true` to also back up immediately on boot.
+
 **What it does**
 
 1. Connects to source MongoDB, lists all collections
